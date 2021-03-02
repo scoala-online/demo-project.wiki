@@ -63,7 +63,3 @@ nx serve java-api
 nx serve react-app
 ```
 
----
-
-# Creating a Workspace
-
