@@ -55,3 +55,15 @@
   - >> In our case it is `org.scoala-online.api`
   - > You can skip *description* and *dependencies*
 
+---
+
+### Adjusting the project for CI
+
+- Update the `package.json` **linting** and **testing** scripts.
+  - > `"test": "nx run-many --all --target=test",`\
+      `"lint": "nx workspace-lint && nx run-many --target=lint --all=true",`\
+      You also have to add this: `"test:ci": "nx run-many --all --target=test --skip-nx-cache",` 
+
+- After you have commited your changes, you will need to *chmod* the **mvnw** files of the **Java** application
+  - > `git update-index --chmod=+x .\apps\java-api\mvnw`\
+      `git update-index --chmod=+x .\apps\java-api\mvnw.cmd`
