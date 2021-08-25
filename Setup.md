@@ -42,7 +42,7 @@ Additionally, you have to remove any leftover files in **AppData/Roaming/** and 
 ### NX
 
 - **NX** is the monorepo management tool that we use
-  - Run `npm i -g nx@11.4.0` 
+  - Run `npm i -g nx` 
 
 ---
 
