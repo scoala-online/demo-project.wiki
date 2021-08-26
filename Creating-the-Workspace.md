@@ -43,7 +43,8 @@
   - Run `npm install --save-dev @nxrocks/nx-spring-boot`
 
 - Generate a **Java** application.
-  - Run `nx g @nxrocks/nx-spring-boot:app java-api`
+  - Run `nx g @nxrocks/nx-spring-boot:project java-api`
+  - > Select Application
   - > Select *Maven*
   - > Select *Jar*
   - > Select *11*
